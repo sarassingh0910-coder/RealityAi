@@ -1,0 +1,12 @@
+runtime:
+  image: python:3.11
+
+commands:
+  package: ""
+  build:
+    - "pip install -r requirements.txt"
+  start: "python3 bot.py"
+
+repository:
+  branch: main
+  auto_deploy: true
