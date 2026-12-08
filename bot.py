@@ -15,7 +15,7 @@ from telegram.ext import (
 from google import genai
 
 # ===== SECURE API KEYS =====
-BOT_TOKEN = os.getenv("9273087198:AAGbcfajYG7g0yDveSAEpRqnpkUUmwL8fc0")
+BOT_TOKEN = os.getenv("9273087198:AAG8MLOvDJGQQuhzlbMR3--XRbD6zf0NEUM")
 GEMINI_API_KEY = os.getenv("AQ.Ab8RN6K5pYHCgaONC5ePhoC78QfOu6XR2IQl8BkNn20zR2yyzA")
 
 if not BOT_TOKEN or not GEMINI_API_KEY:
